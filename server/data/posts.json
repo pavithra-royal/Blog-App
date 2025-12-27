@@ -1,0 +1,24 @@
+[
+  {
+    "id": "0214c5a5-3a87-41cd-9578-59d61b5a9390",
+    "title": "java",
+    "content": "java is a simple and dynamic programming language",
+    "category": "Programming",
+    "tags": [],
+    "createdAt": "2025-12-27T08:10:30.152Z",
+    "updatedAt": "2025-12-27T08:10:30.152Z",
+    "published": true,
+    "featuredImage": null
+  },
+  {
+    "id": "f87a2e6f-d52e-43ae-9004-54f71084d3b8",
+    "title": "spring",
+    "content": "spring is a framework by using spring we can develop enterprise and distributed applications",
+    "category": "Technology",
+    "tags": [],
+    "createdAt": "2025-12-27T08:11:41.436Z",
+    "updatedAt": "2025-12-27T08:11:49.813Z",
+    "published": true,
+    "featuredImage": ""
+  }
+]

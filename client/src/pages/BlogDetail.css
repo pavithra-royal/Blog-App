@@ -1,0 +1,10 @@
+.blog-actions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.blog-actions .btn {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}

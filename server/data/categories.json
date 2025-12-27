@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Technology"
+  },
+  {
+    "id": 2,
+    "name": "Programming"
+  },
+  {
+    "id": 3,
+    "name": "Design"
+  },
+  {
+    "id": 4,
+    "name": "Business"
+  },
+  {
+    "id": 5,
+    "name": "Lifestyle"
+  }
+]
